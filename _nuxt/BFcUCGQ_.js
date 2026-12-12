@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import"./BoIGozAS.js";import{Qt as e,Xt as t,en as n,fn as r,qt as i}from"#entry";import{t as a}from"./BxO4HFms.js";var o={class:`px-4 md:px-8 py-6`},s=n({__name:`index`,setup(n){return(n,s)=>(r(),t(`div`,o,[s[0]||=i(`h1`,{class:`text-2xl font-bold text-white mb-6`},`Giao dịch`,-1),e(a)]))}});export{s as default};
