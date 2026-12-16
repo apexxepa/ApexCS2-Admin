@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Bt as e,Mt as t}from"#entry";async function n(n,r){let{data:i}=await t().auth.getSession(),{supabaseUrl:a,supabaseKey:o}=e().public;try{let e=await fetch(`${a}/functions/v1/${n}`,{method:`POST`,headers:{"Content-Type":`application/json`,apikey:String(o),Authorization:`Bearer ${i.session?.access_token??``}`},body:JSON.stringify(r??{})}),t=await e.json().catch(()=>null);return e.ok?{data:t,error:null}:{data:null,error:t?.error??{code:`HTTP_${e.status}`}}}catch{return{data:null,error:{code:`NETWORK`}}}}export{n as t};
