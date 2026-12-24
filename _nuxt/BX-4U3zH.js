@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import"./BoIGozAS.js";import{Bn as e,Qt as t,Wn as n,Xt as r,en as i,fn as a,qt as o,yt as s}from"#entry";import{t as c}from"./C8PTSDEz.js";var l={class:`px-4 md:px-8 py-6`},u={class:`text-2xl font-bold text-white mb-6`},d=i({__name:`index`,setup(i){let{t:d}=s();return(i,s)=>(a(),r(`div`,l,[o(`h1`,u,n(e(d)(`admin.nav.transactions`)),1),t(c)]))}});export{d as default};
